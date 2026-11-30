@@ -5,6 +5,12 @@ All notable changes to EquilateralAgents Open Core will be documented in this fi
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [3.1.1] - 2026-11-30
+
+### Fixed
+- Use local YAML files for Project/Object standards setup, with no additional package installation.
+- Make the bundled schema example readable by the standards loader.
+
 ## [3.1.0] - 2026-02-02
 
 ### Added
@@ -221,6 +227,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - SQLite persistence layer
 - MIT License
 
+[3.1.1]: https://github.com/Equilateral-AI/equilateral-agents-open-core/compare/v3.1.0...v3.1.1
 [3.1.0]: https://github.com/Equilateral-AI/equilateral-agents-open-core/compare/v3.0.0...v3.1.0
 [3.0.0]: https://github.com/Equilateral-AI/equilateral-agents-open-core/compare/v2.1.0...v3.0.0
 [2.1.0]: https://github.com/Equilateral-AI/equilateral-agents-open-core/compare/v2.0.2...v2.1.0
