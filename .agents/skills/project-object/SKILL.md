@@ -2,7 +2,7 @@
 name: project-object
 description: Session memory that compounds - remember decisions, patterns, and corrections across AI coding sessions. Includes standards injection for consistent code quality.
 author: Equilateral AI
-version: 0.1.0
+version: 0.1.1
 tags: [memory, context, session, standards, continuity]
 ---
 
@@ -267,16 +267,15 @@ Then follow the harvesting rules in this skill to maintain it.
 
 ### Adding Standards
 
-To add standards injection, use the community standards from
-Equilateral Agents (includes serverless, security, testing, API design,
-cost optimization, and more):
+Create a directory for project standards; no package installation is required:
 
 ```bash
-npm install @equilateral/agents
-npx equilateral-agents init --standards
+mkdir -p .standards/yaml
 ```
 
-This creates a `.standards/` directory with YAML rule files.
+Add YAML rule files using the [Standards Schema Reference](references/STANDARDS-SCHEMA.md).
+Review each rule for applicability before adding it. The bundled standards loader
+reads these files directly.
 
 You can also add community-contributed patterns:
 

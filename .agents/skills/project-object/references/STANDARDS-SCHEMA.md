@@ -31,7 +31,8 @@ category: core                     # REQUIRED: patterns | core | serverless | se
 priority: 10                       # REQUIRED: 10=critical, 20=important, 30=advisory
 updated: 2026-02-01                # REQUIRED: ISO date
 
-rules:                             # REQUIRED: actionable rules
+# REQUIRED: actionable rules
+rules:
   - action: ALWAYS                 # ALWAYS | NEVER | USE | PREFER | AVOID
     rule: "Fail fast and loud -- make failures obvious and immediate"
   - action: NEVER
@@ -41,7 +42,8 @@ rules:                             # REQUIRED: actionable rules
     applies_to:                    # Optional: file glob patterns
       - "src/**/*.js"
 
-anti_patterns:                     # REQUIRED: what NOT to do
+# REQUIRED: what NOT to do
+anti_patterns:
   - "Returning mock/default objects in catch blocks to hide API failures"
   - "Logging a warning and returning success when required data is missing"
 
@@ -91,15 +93,16 @@ tags:                              # Optional: for filtering
 
 ### Open Standards (curated)
 
-Pre-built standards via the Equilateral Agents package:
+Create a directory for reviewed YAML standards; no package installation is required:
 
 ```bash
-npm install @equilateral/agents
-npx equilateral-agents init --standards
+mkdir -p .standards/yaml
 ```
 
-Includes: development principles, testing, API design, serverless/Lambda,
-cost optimization, security, and AWS Well-Architected Framework patterns.
+Add files following the schema above. For existing curated rules, review the
+[Open Core standards library](https://github.com/Equilateral-AI/equilateral-agents-open-core/tree/main/.standards/yaml)
+and copy only the applicable YAML files into this directory. The bundled loader
+reads these files directly.
 
 ### Community Standards (contributed)
 
